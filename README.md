@@ -41,5 +41,3 @@ cd Ghost-mail
 pip install requests colorama
 
 python ghost-mail.py
-
-<img width="1080" height="1199" alt="1000014350" src="https://github.com/user-attachments/assets/f72c7659-bd8c-434b-8abc-cbdebf4f796e" />
